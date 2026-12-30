@@ -1,0 +1,17 @@
+# Local build outputs
+/*.exe
+/*.test
+/*.test.exe
+/dist/
+/bin/
+*.zip
+*.log
+
+# Editor and local configuration
+.vscode/
+.idea/
+.env
+.env.*
+__pycache__/
+.DS_Store
+Thumbs.db

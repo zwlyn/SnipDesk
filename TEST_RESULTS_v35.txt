@@ -1,0 +1,249 @@
+=== RUN   TestBoxPassUniform
+--- PASS: TestBoxPassUniform (0.00s)
+=== RUN   TestBoxPassImpulse
+--- PASS: TestBoxPassImpulse (0.00s)
+=== RUN   TestBMP
+--- PASS: TestBMP (0.00s)
+=== RUN   TestDistanceSegment
+--- PASS: TestDistanceSegment (0.00s)
+=== RUN   TestAutoTextRect
+--- PASS: TestAutoTextRect (0.00s)
+=== RUN   TestAutoTextContentDimensions
+--- PASS: TestAutoTextContentDimensions (0.00s)
+=== RUN   TestPickerBGRA
+--- PASS: TestPickerBGRA (0.00s)
+=== RUN   TestPickerColorRoundTrip
+--- PASS: TestPickerColorRoundTrip (0.00s)
+=== RUN   TestPickerEdgeCenter
+--- PASS: TestPickerEdgeCenter (0.00s)
+=== RUN   TestPickerMonitorPlacement
+--- PASS: TestPickerMonitorPlacement (0.00s)
+=== RUN   TestPickerPinScaledCoordinates
+--- PASS: TestPickerPinScaledCoordinates (0.00s)
+=== RUN   TestPickerCommandRouting
+--- PASS: TestPickerCommandRouting (0.00s)
+=== RUN   TestPickerAutoVisibility
+--- PASS: TestPickerAutoVisibility (0.00s)
+=== RUN   TestPickerBrushModes
+--- PASS: TestPickerBrushModes (0.00s)
+=== RUN   TestStartupConflict
+--- PASS: TestStartupConflict (0.00s)
+=== RUN   TestChangedConflictRollback
+--- PASS: TestChangedConflictRollback (0.00s)
+=== RUN   TestSwapBindings
+--- PASS: TestSwapBindings (0.00s)
+=== RUN   TestToolbarMasks
+--- PASS: TestToolbarMasks (0.00s)
+=== RUN   TestIconRasterAtDPI
+--- PASS: TestIconRasterAtDPI (0.03s)
+=== RUN   TestMosaicClick
+--- PASS: TestMosaicClick (0.00s)
+=== RUN   TestMosaicFastDrag
+--- PASS: TestMosaicFastDrag (0.00s)
+=== RUN   TestMosaicEdge
+--- PASS: TestMosaicEdge (0.00s)
+=== RUN   TestMosaicTranslation
+--- PASS: TestMosaicTranslation (0.00s)
+=== RUN   TestMosaicAverage
+--- PASS: TestMosaicAverage (0.00s)
+=== RUN   TestMosaicDuplicateStrokePoints
+--- PASS: TestMosaicDuplicateStrokePoints (0.00s)
+=== RUN   TestOCRPassPlans
+--- PASS: TestOCRPassPlans (0.00s)
+=== RUN   TestOCRBilinearTile
+--- PASS: TestOCRBilinearTile (0.00s)
+=== RUN   TestOCRTileRestore
+--- PASS: TestOCRTileRestore (0.00s)
+=== RUN   TestOCRMergeEnhancement
+--- PASS: TestOCRMergeEnhancement (0.00s)
+=== RUN   TestOCRTileNoDuplicateSeam
+--- PASS: TestOCRTileNoDuplicateSeam (0.00s)
+=== RUN   TestOCRQualityFirstOrder
+--- PASS: TestOCRQualityFirstOrder (0.00s)
+=== RUN   TestOCRMergeAllScales
+--- PASS: TestOCRMergeAllScales (0.00s)
+=== RUN   TestOCRDarkContrast
+--- PASS: TestOCRDarkContrast (0.00s)
+=== RUN   TestOCRLayoutMissingCell
+--- PASS: TestOCRLayoutMissingCell (0.00s)
+=== RUN   TestOCRRecoverPartial
+--- PASS: TestOCRRecoverPartial (0.00s)
+=== RUN   TestOCRTableTabs
+--- PASS: TestOCRTableTabs (0.00s)
+=== RUN   TestOCRConsensus
+--- PASS: TestOCRConsensus (0.00s)
+=== RUN   TestOCRWordBounds
+--- PASS: TestOCRWordBounds (0.00s)
+=== RUN   TestOCRCopyMixedLines
+--- PASS: TestOCRCopyMixedLines (0.00s)
+=== RUN   TestPickerIdleSelection
+--- PASS: TestPickerIdleSelection (0.00s)
+=== RUN   TestOCRRegionPagesPaddingAndMapping
+--- PASS: TestOCRRegionPagesPaddingAndMapping (0.00s)
+=== RUN   TestOCRRegionPageContrast
+--- PASS: TestOCRRegionPageContrast (0.00s)
+=== RUN   TestOCRRegionPagesSize
+--- PASS: TestOCRRegionPagesSize (0.00s)
+=== RUN   TestOCRUserSampleFiveMissingCells
+    ocr_regions_test.go:115: 38 layout regions; 5 mock uncovered regions in 1 packed pages; all five targets scheduled
+--- PASS: TestOCRUserSampleFiveMissingCells (0.83s)
+=== RUN   TestPinFrameRoundTrip
+--- PASS: TestPinFrameRoundTrip (0.00s)
+=== RUN   TestPinFrameZoomAnchor
+--- PASS: TestPinFrameZoomAnchor (0.00s)
+=== RUN   TestPinFrameSourcePixel
+--- PASS: TestPinFrameSourcePixel (0.00s)
+=== RUN   TestPreferenceLayoutFitsWorkArea
+--- PASS: TestPreferenceLayoutFitsWorkArea (0.00s)
+=== RUN   TestPreferenceDefaults
+--- PASS: TestPreferenceDefaults (0.00s)
+=== RUN   TestHotkeyValidation
+--- PASS: TestHotkeyValidation (0.00s)
+=== RUN   TestPreferencesLegacyMigration
+--- PASS: TestPreferencesLegacyMigration (0.00s)
+=== RUN   TestPreferenceRoundTrip
+--- PASS: TestPreferenceRoundTrip (0.00s)
+=== RUN   TestPreferenceNormalizeInvalid
+--- PASS: TestPreferenceNormalizeInvalid (0.00s)
+=== RUN   TestPickerPreferenceMigration
+--- PASS: TestPickerPreferenceMigration (0.00s)
+=== RUN   TestRecordedGIFDeltaReader
+--- PASS: TestRecordedGIFDeltaReader (0.00s)
+=== RUN   TestRecordingAudioGaps
+--- PASS: TestRecordingAudioGaps (0.00s)
+=== RUN   TestRecordingAVIStreams
+--- PASS: TestRecordingAVIStreams (0.00s)
+=== RUN   TestRecordingClockPause
+--- PASS: TestRecordingClockPause (0.03s)
+=== RUN   TestRecordingGIFRoundTrip
+--- PASS: TestRecordingGIFRoundTrip (0.01s)
+=== RUN   TestRecordingDiffIgnoresAlpha
+--- PASS: TestRecordingDiffIgnoresAlpha (0.00s)
+=== RUN   TestRecordingTimingAndSize
+--- PASS: TestRecordingTimingAndSize (0.00s)
+=== RUN   TestRecordingPaletteLimit
+--- PASS: TestRecordingPaletteLimit (0.04s)
+=== RUN   TestRecordingLongDelay
+--- PASS: TestRecordingLongDelay (0.00s)
+=== RUN   TestRecordingTimelineNoCumulativeDrift
+--- PASS: TestRecordingTimelineNoCumulativeDrift (0.00s)
+=== RUN   TestMP4Sizes
+--- PASS: TestMP4Sizes (0.00s)
+=== RUN   TestMP4LongTimeline
+--- PASS: TestMP4LongTimeline (0.00s)
+=== RUN   TestMP4AudioRing
+--- PASS: TestMP4AudioRing (0.01s)
+=== RUN   TestMP4NV12
+--- PASS: TestMP4NV12 (0.00s)
+=== RUN   TestMP4SaveSingle
+--- PASS: TestMP4SaveSingle (0.00s)
+=== RUN   TestMP4SavePartsAndCollision
+--- PASS: TestMP4SavePartsAndCollision (0.00s)
+=== RUN   TestMP4SaveClosesOnlyItsScreenshot
+--- PASS: TestMP4SaveClosesOnlyItsScreenshot (0.00s)
+=== RUN   TestMP4SaveRejectTemporaryDirectory
+--- PASS: TestMP4SaveRejectTemporaryDirectory (0.00s)
+=== RUN   TestVoiceGainQuietSpeech
+--- PASS: TestVoiceGainQuietSpeech (0.00s)
+=== RUN   TestVoiceGainSilence
+--- PASS: TestVoiceGainSilence (0.00s)
+=== RUN   TestVoiceGainNoiseFloor
+--- PASS: TestVoiceGainNoiseFloor (0.00s)
+=== RUN   TestVoiceGainLoudAfterQuiet
+--- PASS: TestVoiceGainLoudAfterQuiet (0.00s)
+=== RUN   TestVoiceGainPreservesInputAndLength
+--- PASS: TestVoiceGainPreservesInputAndLength (0.00s)
+=== RUN   TestVoiceGainRecoversAfterLoud
+--- PASS: TestVoiceGainRecoversAfterLoud (0.00s)
+=== RUN   TestRedactEllipseMask
+--- PASS: TestRedactEllipseMask (0.00s)
+=== RUN   TestRedactBrushDot
+--- PASS: TestRedactBrushDot (0.00s)
+=== RUN   TestRedactFastStroke
+--- PASS: TestRedactFastStroke (0.00s)
+=== RUN   TestRedactMaskedOutput
+--- PASS: TestRedactMaskedOutput (0.00s)
+=== RUN   TestRedactPixelate
+--- PASS: TestRedactPixelate (0.00s)
+=== RUN   TestRedactBlurUniform
+--- PASS: TestRedactBlurUniform (0.00s)
+=== RUN   TestAnnotationNumber
+--- PASS: TestAnnotationNumber (0.00s)
+=== RUN   TestOutputFailedEncoderPreservesExistingFile
+--- PASS: TestOutputFailedEncoderPreservesExistingFile (0.00s)
+=== RUN   TestOutputSuccessfulReplacement
+--- PASS: TestOutputSuccessfulReplacement (0.00s)
+=== RUN   TestOutputFailedNewFileNotPublished
+--- PASS: TestOutputFailedNewFileNotPublished (0.00s)
+=== RUN   TestOutputGIFCopyRetryAndUnicodePath
+--- PASS: TestOutputGIFCopyRetryAndUnicodePath (0.00s)
+=== RUN   TestOutputRenameFailureDoesNotRemoveDirectory
+--- PASS: TestOutputRenameFailureDoesNotRemoveDirectory (0.00s)
+=== RUN   TestOutputImageFormats
+=== RUN   TestOutputImageFormats/.png
+=== RUN   TestOutputImageFormats/.jpg
+=== RUN   TestOutputImageFormats/.bmp
+--- PASS: TestOutputImageFormats (0.01s)
+    --- PASS: TestOutputImageFormats/.png (0.01s)
+    --- PASS: TestOutputImageFormats/.jpg (0.00s)
+    --- PASS: TestOutputImageFormats/.bmp (0.00s)
+=== RUN   TestStartupStatusCases
+--- PASS: TestStartupStatusCases (0.00s)
+=== RUN   TestEditableStrokeKinds
+--- PASS: TestEditableStrokeKinds (0.00s)
+=== RUN   TestHollowShapeHit
+--- PASS: TestHollowShapeHit (0.00s)
+=== RUN   TestToolbarRecordSlot
+--- PASS: TestToolbarRecordSlot (0.00s)
+=== RUN   TestArrowOutlineDirectionsAndScale
+--- PASS: TestArrowOutlineDirectionsAndScale (0.00s)
+=== RUN   TestArrowDegenerateAndTranslation
+--- PASS: TestArrowDegenerateAndTranslation (0.00s)
+=== RUN   TestRotateXY
+--- PASS: TestRotateXY (0.00s)
+=== RUN   TestScaleTextBox
+--- PASS: TestScaleTextBox (0.00s)
+=== RUN   TestNormalizeAngle
+--- PASS: TestNormalizeAngle (0.00s)
+=== RUN   TestAnchoredScaleAllCorners
+--- PASS: TestAnchoredScaleAllCorners (0.00s)
+=== RUN   TestAnchoredScaleRotated
+--- PASS: TestAnchoredScaleRotated (0.00s)
+=== RUN   TestAnchoredScaleCrossing
+--- PASS: TestAnchoredScaleCrossing (0.00s)
+=== RUN   TestHighResolutionWheel
+--- PASS: TestHighResolutionWheel (0.00s)
+=== RUN   TestFitTextHeight
+--- PASS: TestFitTextHeight (0.00s)
+=== RUN   TestTrayCompactLayout
+--- PASS: TestTrayCompactLayout (0.00s)
+=== RUN   TestTrayShortcutLabel
+--- PASS: TestTrayShortcutLabel (0.00s)
+=== RUN   TestToolbarDPI
+--- PASS: TestToolbarDPI (0.00s)
+=== RUN   TestToolbarNarrowMonitor
+--- PASS: TestToolbarNarrowMonitor (0.00s)
+=== RUN   TestResizeAxisFixedOpposite
+--- PASS: TestResizeAxisFixedOpposite (0.00s)
+=== RUN   TestRemapAxis
+--- PASS: TestRemapAxis (0.00s)
+=== RUN   TestRotatedResizeDirection
+--- PASS: TestRotatedResizeDirection (0.00s)
+=== RUN   TestSafeUTF16Boundary
+--- PASS: TestSafeUTF16Boundary (0.00s)
+=== RUN   TestWatermarkTemplate
+--- PASS: TestWatermarkTemplate (0.00s)
+=== RUN   TestWatermarkNormalize
+--- PASS: TestWatermarkNormalize (0.00s)
+=== RUN   TestWatermarkNinePositions
+--- PASS: TestWatermarkNinePositions (0.00s)
+=== RUN   TestWatermarkCentered
+--- PASS: TestWatermarkCentered (0.00s)
+=== RUN   TestWatermarkTileLayout
+--- PASS: TestWatermarkTileLayout (0.00s)
+=== RUN   TestWatermarkRotationBounds
+--- PASS: TestWatermarkRotationBounds (0.00s)
+=== RUN   TestWatermarkSettingsRoundTrip
+--- PASS: TestWatermarkSettingsRoundTrip (0.00s)
+PASS
+ok  	command-line-arguments	2.021s

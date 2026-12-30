@@ -1,0 +1,8 @@
+# Windows manual regression checklist
+
+1. F1 select a browser table, start long capture, scroll gradually. Test auto on/off, bottom detection, undo capture and cancel. Select near screen edges and across negative monitor coordinates; verify controls stay out of sampled pixels.
+2. Finish immediately after a scroll. The last stable viewport should be included; if the stitch cannot be matched, explicit partial-result confirmation is required.
+3. Done must return to the same selection and original toolbar without any result or Edit window. Verify scroll track, wheel, Shift+wheel, PgUp/PgDn, Home/End. Draw on separate pages, go back, edit an earlier mark, undo/redo across pages. Test line widths, text, arrows, mosaic, watermark, OCR current viewport.
+4. Save, copy and pin: inspect actual image dimensions, including content outside the visible viewport and all marks. Cancel the file dialog and verify the document and shapes remain. Right click/Esc exit consistently. Verify other ordinary captures are unchanged after exit.
+5. Start recording from F1: compare all 20 toolbar slots and physical location to screenshot mode. Select each enabled tool; properties should appear on the normal side. Disabled tools must not cause actions. Drag recording controls independently; annotation bar must stay fixed. Test desktop mode, Esc, right click, clear and undo.
+6. Record with mic, pause/resume, edit shapes, save MP4. Verify prior recording and audio behavior. Discard returns to original screenshot. Full-screen/edge/high-DPI/multiple-monitor layout, text IME, WDA capture exclusion and 24h endurance remain real-machine tests.
