@@ -1,13 +1,12 @@
-# Local build outputs
-/*.exe
-/*.test
-/*.test.exe
+# Build products
+*.exe
+*.test
 /dist/
 /bin/
 *.zip
 *.log
 
-# Editor and local configuration
+# Local editor files and configuration
 .vscode/
 .idea/
 .env
